@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying CV-QEM paper when using these materials."
+title: "CV-QEM main-text benchmarks"
+type: software
+version: 1.0.0
+repository-code: "https://github.com/fujinshojo/eqem-cv-code"
+authors:
+  - family-names: Zhang
+    given-names: Jingpeng
+  - family-names: Li
+    given-names: Shengyong
+  - family-names: Han
+    given-names: Jie
+  - family-names: Zhao
+    given-names: Qianchuan
+  - family-names: Zhang
+    given-names: Jing
+  - family-names: Xiang
+    given-names: Ze-Liang
+license: Apache-2.0

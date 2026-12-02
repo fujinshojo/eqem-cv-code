@@ -1,0 +1,12 @@
+CV-QEM training methods
+Copyright 2026 CV-QEM authors
+
+The scOT backbone in src/cvqem/models/transformer_adaln.py derives from the Poseidon/scOT
+implementation and Hugging Face Transformers SwinV2. Its original source
+header is preserved. Hugging Face-derived portions acknowledge Apache-2.0.
+The ConvNeXtBlock portion carries the Meta Platforms MIT notice reproduced
+in that file. Existing third-party notices and license terms remain applicable.
+
+Poseidon: https://github.com/camlab-ethz/poseidon
+Transformers: https://github.com/huggingface/transformers
+ConvNeXt: https://github.com/facebookresearch/ConvNeXt

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eqem-cv"
+version = "1.0.0"
+description = "Model architectures and training methods for CV quantum error mitigation"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy==2.2.6", "scipy==1.15.2", "torch==2.8.0", "transformers==4.57.1", "qutip==5.2.1", "matplotlib==3.10.6", "tqdm==4.67.1", "tensorboard==2.20.0"]
+
+[project.urls]
+Repository = "https://github.com/fujinshojo/eqem-cv-code"
+
+[tool.setuptools.packages.find]
+where = ["src"]

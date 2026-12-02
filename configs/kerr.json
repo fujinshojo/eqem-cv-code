@@ -1,0 +1,45 @@
+{
+  "benchmark": "kerr",
+  "system_cutoff": 15,
+  "initial_alpha": [
+    0.8,
+    -0.45
+  ],
+  "loss_rates": [
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7
+  ],
+  "forward_loss": 0.3,
+  "epochs": 750,
+  "models": {
+    "transformer": {
+      "batch_size": 1024,
+      "lr": 0.00015,
+      "seed": 20260728,
+      "num_noise_channels": 5,
+      "patch_size": 2,
+      "embed_dim": 32,
+      "depths": [
+        2,
+        2,
+        6,
+        2
+      ],
+      "num_heads": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "window_size": 8
+    },
+    "cnn": {
+      "batch_size": 512,
+      "lr": 0.0002,
+      "seed": 20260728
+    }
+  }
+}

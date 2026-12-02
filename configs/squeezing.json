@@ -1,0 +1,45 @@
+{
+  "benchmark": "squeezing",
+  "system_cutoff": 15,
+  "initial_alpha": [
+    0.63,
+    1.23
+  ],
+  "loss_rates": [
+    0.1,
+    0.13333333333333333,
+    0.16666666666666666,
+    0.2,
+    0.2333333333333333
+  ],
+  "forward_loss": 0.1,
+  "epochs": 750,
+  "models": {
+    "transformer": {
+      "batch_size": 1024,
+      "lr": 0.00015,
+      "seed": 20260824,
+      "num_noise_channels": 5,
+      "patch_size": 2,
+      "embed_dim": 32,
+      "depths": [
+        2,
+        2,
+        6,
+        2
+      ],
+      "num_heads": [
+        2,
+        4,
+        8,
+        16
+      ],
+      "window_size": 8
+    },
+    "cnn": {
+      "batch_size": 512,
+      "lr": 0.0002,
+      "seed": 20260824
+    }
+  }
+}
